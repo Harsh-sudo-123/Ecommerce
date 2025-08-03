@@ -1,0 +1,310 @@
+ 
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+ 
+.login-signup-container {
+    
+     display:flex;
+     justify-content: space-around;
+     margin:5% 5% 5% 0;
+     align-items: center;
+}
+ .login-container
+ {
+max-width: 300px;
+    width: 80%;
+ }
+
+ .shop-img-container {
+    width: 100%;  
+    max-width: 800px; 
+    overflow: hidden;  
+    display: flex;
+    justify-content: center;  
+    align-items: center;  
+    margin-right:3%;
+    margin-left:0;
+  
+    img {
+      width: 100%;  
+      height: auto;  
+      object-fit: cover;  
+    }
+  }
+  
+
+ 
+.login-container h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+}
+
+.login-container p {
+    font-family: 'Inter', sans-serif;
+}
+
+ 
+.input-group {
+    margin-bottom: 0.8rem;
+}
+
+.login-container input {
+    width: 96%;
+    padding: 12px;
+    font-size: 1rem;
+    padding-left: 0;   
+    border-width: 0;
+    border-bottom-width: 1px;
+    border-color: rgb(192, 189, 189);
+    outline: none; 
+    transition: border 0.3s ease-in-out;
+}
+
+.login-container input::placeholder {
+    color: rgb(192, 187, 187);
+}
+
+.login-container input:focus {
+    border-width: 0;
+    border-bottom-width: 1px;
+    border-color: rgb(155, 152, 152);
+}
+
+ .button-group {
+    display: flex;
+    justify-content: space-between;  
+    align-items: center;
+    gap: 10px; 
+    width: 100%;
+    margin-bottom: 2%;
+}
+
+ 
+.login-container #login-btn {
+    padding: 12px;
+    font-size: 1rem;
+    background-color: #e91515;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    flex: 1; 
+    text-align: center;
+}
+
+.login-container #login-btn:hover {
+    background-color: #9b1818;
+}
+
+ .login-container .forgot-password {
+    background: none;
+    border: none;
+    color: red;
+    cursor: pointer;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    transition: color 0.3s;
+    flex: 1;  
+    text-align: center;
+}
+
+.login-container .forgot-password:hover {
+    color: darkred;
+}
+
+ 
+.login-container .reset-message {
+    color: green;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+ 
+@media (max-width: 500px) {
+  .shop-img-container{
+    display:none;
+  }
+    .login-container {
+        padding: 1.5rem;
+    }
+
+    .login-container h1 {
+        font-size: 1.7rem;
+    }
+
+    .login-container input, .login-container #login-btn {
+        padding: 10px;
+        font-size: 0.95rem;
+    }
+
+    .login-container .forgot-password {
+        font-size: 0.85rem;
+    }
+
+     .button-group {
+        flex-direction: column;
+        gap: 15px;
+        
+    }
+
+    .login-container #login-btn, .login-container .forgot-password {
+        width: 100%; 
+    }
+}
+
+
+ 
+.singup-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+}
+
+#create-btn, #google-btn {
+    width: 100%;   
+    max-width: 100%;   
+    padding: 12px;
+    font-size: 1rem;
+   
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    text-align: center;  
+}
+
+#create-btn
+{
+    background-color: red;
+    margin-bottom: 0.5rem;
+}
+
+#google-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: white;
+    color: #333;
+    border: 1px solid #ccc;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#google-btn:hover {
+    background-color: #f5f5f5;
+}
+
+#google-img {
+    width: 20px;
+    height: 20px;
+}
+
+.error-text
+{
+    color:red
+}
+
+@media (max-width: 500px) {
+    .singup-btn {
+        gap: 8px;
+        width: 100%;
+    }
+    
+    #create-btn, #google-btn {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+    
+
+    #google-img {
+        width: 18px;
+        height: 18px;
+    }
+}
+
+  
+  #go-to-login
+  {
+    text-align: center;
+    color:grey;
+    font-size: 0.85rem; 
+  }
+   
+  .forgetPassword {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .forgetPasswordWindow {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  
+    input {
+      width: 100%;
+      padding: 0.75rem;
+      margin-top: 0.5rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+  
+    .error-text {
+      color: #e74c3c;
+      font-size: 0.85rem;
+      margin-top: 0.5rem;
+    }
+  
+    .button-group {
+      margin-top: 1.5rem;
+      display: flex;
+      gap: 1rem;
+  
+      button {
+        flex: 1;
+        padding: 0.75rem;
+        font-size: 1rem;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+  
+        &:first-child {
+          background: #eee;
+        }
+  
+        &:last-child {
+          background: #6c63ff;
+          color: white;
+  
+          &:hover {
+            background: #574fd6;
+          }
+        }
+      }
+    }
+  }
+  
+  .input-password-wrapper {
+    position: relative;
+     display: flex;
+    align-items: center;
+  }
+
+  .input-password-wrapper input {
+    padding-right: 40px;
+  }

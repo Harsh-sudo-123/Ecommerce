@@ -25,3 +25,11 @@ dist-ssr
 
 # env files
 .env*
+
+
+# Ignore Blockchain.txt
+Blockchain.txt
+Blockchain2.txt
+Blockchain3.txt
+Blockchain4.txt
+Blockchain5.txt

@@ -1,0 +1,183 @@
+.payment-gateway {
+  text-align: center;
+  border-radius: 12px;
+  transition: box-shadow 0.3s ease;
+
+  h2 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    color: #333;
+  }
+
+  .connect-button,
+  .send-button {
+    width: 100%;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    color: #fff;
+    cursor: pointer;
+    margin: 1rem 0 1rem 0;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+    letter-spacing: 0.5px;
+  }
+
+  .connect-button {
+    background-color: #4e44ce;
+
+    &:hover {
+      background-color: darken(#4e44ce, 10%);
+      transform: translateY(-2px);
+    }
+
+    &.connected {
+      background-color: #4caf50;
+      cursor: default;
+
+      &:hover {
+        background-color: #4caf50;
+        transform: none;
+      }
+    }
+  }
+
+  .send-button {
+    background-color: #4e44ce;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    &:hover:not(:disabled) {
+      background-color: darken(#4e44ce, 10%);
+      transform: translateY(-2px);
+    }
+
+    &:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    &.processing {
+      background-color: #777;
+    }
+  }
+
+  .transaction-info {
+    margin: 1.5rem 0;
+
+    .tx-link {
+      color: #4e44ce;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.2s;
+
+      &:hover {
+        text-decoration: underline;
+        color: darken(#4e44ce, 10%);
+      }
+    }
+  }
+
+  .status-message {
+    margin-top: 1rem;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.95rem;
+
+    &.success {
+      background-color: rgba(76, 175, 80, 0.1);
+      color: darken(#4caf50, 15%);
+    }
+
+    &.failure {
+      background-color: rgba(244, 67, 54, 0.1);
+      color: darken(#f44336, 15%);
+    }
+  }
+}
+
+.place-order-container {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.place-order {
+  background-color: white;
+  padding: 2rem 2.5rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+  h2 {
+    color: #4caf50;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    margin-bottom: 1.5rem;
+    color: #333;
+  }
+
+  .place-order-btn {
+    background-color: rgb(209, 144, 201);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 12px;
+    border: none;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-bottom: 1%;
+
+    &:hover {
+      background-color: darken(#4e44ce, 10%);
+    }
+  }
+}
+
+//
+.payment-progress-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .progress-content {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: center;
+  }
+}
+
+.spinner {
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #3498db;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+  margin: 20px auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

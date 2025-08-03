@@ -1,23 +1,20 @@
-import { Navigate } from 'react-router-dom';
-import { ROUTES_CONFIG, WILDCARD_ROUTES } from '../Shared/Constants';
-import Dashboard from '../Views/Dashboard/Dashboard';
+import { ROUTES_CONFIG } from '../Shared/Constants';
 import { CustomRouter } from './RootRoutes';
+import { SHARED_ROUTES } from './SharedRoutes';
 
+import Login from '../Views/Auth/Login/Login';
+import Signup from '../Views/Auth/Signup';
 // eslint-disable-next-line import/prefer-default-export
 export const PUBLIC_ROUTES: Array<CustomRouter> = [
-  {
-    path: ROUTES_CONFIG.HOMEPAGE.path,
-    element: <Dashboard />,
-    title: ROUTES_CONFIG.HOMEPAGE.title,
-  },
+  ...SHARED_ROUTES,
   {
     path: `${ROUTES_CONFIG.LOGIN.path}`,
     title: ROUTES_CONFIG.LOGIN.title,
-    element: '<Login />',
+    element: <Login />,
   },
   {
-    path: '*',
-    element: <Navigate to={WILDCARD_ROUTES.PUBLIC} />,
-    title: 'Rendering wildcard',
+    path: `${ROUTES_CONFIG.SIGNUP.path}`,
+    element: <Signup />,
+    title: ROUTES_CONFIG.SIGNUP.title,
   },
 ];

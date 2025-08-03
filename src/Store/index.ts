@@ -15,6 +15,8 @@ import { setupListeners } from '@reduxjs/toolkit/query';
 import api from '../Services/Api/api';
 import common from './Common';
 import loader from './Loader';
+import addressReducer from './Address/AddressSlice';
+import totalItemReducer from './Item/total_item_slice';
 
 const rootPersistConfig = {
   key: 'root',
@@ -24,6 +26,11 @@ const rootPersistConfig = {
 const reducers = combineReducers({
   common,
   loader,
+  address: addressReducer,
+  item: totalItemReducer,
+  // cart:cartReducer, //Added cart reducer here.
+  // wishlist:wishlistReducer,
+
   [api.reducerPath]: api.reducer,
 });
 
