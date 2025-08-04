@@ -4,13 +4,13 @@ import { getAuth, GoogleAuthProvider } from 'firebase/auth';
 import { getFirestore } from 'firebase/firestore';
 
 const firebaseConfig = {
-  apiKey: import.meta.env.VITE_API_KEY,
-  authDomain: import.meta.env.VITE_AUTH_DOMAIN,
-  projectId: import.meta.env.VITE_PROJECT_ID,
-  storageBucket: import.meta.env.VITE_STORAGE_BUCKET,
-  messagingSenderId: import.meta.env.VITE_MESSAGING_SENDER_ID,
-  appId: import.meta.env.VITE_APP_ID,
-  measurementId: import.meta.env.VITE_MEASUREMENT_ID,
+   apiKey: "AIzaSyDpTa1wjzsRdfjaIE74vx1PHMQZuJ9b_jY",
+  authDomain: "ecommerce-3c970.firebaseapp.com",
+  projectId: "ecommerce-3c970",
+  storageBucket: "ecommerce-3c970.firebasestorage.app",
+  messagingSenderId: "106704861208",
+  appId: "1:106704861208:web:e885b81f73bd0d92f32b6d",
+  measurementId: "G-23RG7TZCE8"
 };
 
 const app = initializeApp(firebaseConfig);
